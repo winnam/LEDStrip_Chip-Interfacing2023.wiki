@@ -6,6 +6,6 @@ Once I got my Arduino code up and running, my next goal was creating a library i
 
 **setPixelColor()** - Assign the hex color for a specific index.
 
-**clear()** - Clear out all color from the LEDs.
+**clear()** - Clear out all color assignment from the LEDs.
 
 I am including within the project files my attempted library (**LEDStrip.h**) and typed out methods (**LEDStrip_Methods.c**).
