@@ -14,7 +14,7 @@ Here is the circuit set up for the WS2812B :
 <p align="center">
    <img src= "https://user-images.githubusercontent.com/89352294/229375009-b2cb571f-2e4f-4614-a85e-9c9f348782a7.jpg" width="400" height="400" />
 </p>
-Here are some example videos of me demonstating the WS2812B with Arduino code in use:z
+Here are some example videos of me demonstrating the WS2812B with Arduino code in use:
 
   **Demo of LEDStrip_TurnOn :** https://youtu.be/n2RnXqCWE58
   
